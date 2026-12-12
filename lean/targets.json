@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-193731-3104-JoshiSturmianMonochromaticProgressionUnitStepMinimum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\alpha$ be irrational with $0<\\alpha<1$. Define the right-infinite Sturmian word $(s_i)_{i\\ge 0}$ by setting $s_i=a$ if $\\{(i+1)\\alpha\\}\\in[0,1-\\alpha)$ and $s_i=b$ if $\\{(i+1)\\alpha\\}\\in[1-\\alpha,1)$, where $\\{x\\}$ denotes the fractional part.\n\nFor each positive integer $d$, let $A_\\alpha(d)$ be the supremum in $\\mathbb{N}\\cup\\{\\infty\\}$ of the positive lengths $\\ell$ for which there are a start index $i\\ge 0$ and a letter $c\\in\\{a,b\\}$ with $s_{i+kd}=c$ for every integer $0\\le k<\\ell$.\n\nFor every such slope $\\alpha$, does the following hold for every integer $d\\ge 1$?\n$$\nA_\\alpha(d)\\ge A_\\alpha(1)\n$$",
+          "title": "Joshi’s unit-step minimum conjecture for monochromatic progressions in Sturmian words",
+          "value": "The conjecture asks whether consecutive positions always attain the smallest possible longest monochromatic progression length among positive differences at a fixed slope."
+        },
+        "zh": {
+          "statement": "设 $\\alpha$ 为满足 $0<\\alpha<1$ 的无理数。定义右无限 Sturmian 词 $(s_i)_{i\\ge 0}$。当 $\\{(i+1)\\alpha\\}\\in[0,1-\\alpha)$ 时，取 $s_i=a$。当 $\\{(i+1)\\alpha\\}\\in[1-\\alpha,1)$ 时，取 $s_i=b$。这里 $\\{x\\}$ 表示 $x$ 的小数部分。\n\n对每个正整数 $d$，令 $A_\\alpha(d)$ 为所有满足下述条件的正整数长度 $\\ell$ 在 $\\mathbb{N}\\cup\\{\\infty\\}$ 中的上确界。存在起点 $i\\ge 0$ 和字母 $c\\in\\{a,b\\}$，使得对每个整数 $0\\le k<\\ell$ 都有 $s_{i+kd}=c$。\n\n对每个这样的斜率 $\\alpha$ 和每个整数 $d\\ge 1$，下式是否都成立？\n$$\nA_\\alpha(d)\\ge A_\\alpha(1)\n$$",
+          "title": "Joshi 关于 Sturmian 词中单色等差数列在公差为一时取最小值的猜想",
+          "value": "猜想询问固定斜率时，在所有正公差对应的最长单色等差数列长度中，公差为一是否总能取得最小值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Gandhar Joshi"
+        ],
+        "locator": "Conjecture 4.4.12, printed page 86",
+        "path": "README.md",
+        "prior_credit": "Joshi posed the conjecture in his thesis. He proved the small-step-distance case in Theorem 4.3.4 and a sharp lower bound for the fixed slope in his running example in Lemma 5.1.7.",
+        "revision": "d16677724dec341d62580df2f5c8332ac9880b10",
+        "sha256": "2be0299a4b1bcffc3a74bd194877305c6467d2255593b1041ed1a53b4fb5568b"
+      },
+      "state": "preparing",
+      "target_digest": "bdf731ec980e9b01966ba239861b7bd6d5b5cd98ac810b87ae99ce66b21ab4e1"
+    }
+  }
 }
